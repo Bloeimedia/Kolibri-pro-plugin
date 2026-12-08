@@ -1,79 +1,61 @@
 {
-  "generated_at": "2026-12-07T11:35:27.826Z",
+  "generated_at": "2026-12-08T13:15:12.864Z",
   "source_url": "https://www.pararius.nl/makelaars/woltersum/vici-vastgoed",
   "cards": [
     {
-      "external_id": "pararius_4384adad77ee9db7",
+      "external_id": "pararius_71cd104a53e6aacd",
       "title": "Just a moment...",
-      "url": "https://www.pararius.nl/appartement-te-huur/grijpskerk/741be007/herestraat",
-      "price": "1220",
-      "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=600&auto=webp",
+      "url": "https://www.pararius.nl/kamer-te-huur/enschede/bc91ee2d/gerststraat",
+      "price": "875",
+      "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=600&auto=webp",
       "images": [
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=600&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=1200&auto=webp&height=800&fit=crop",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=1200&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/a506e47a-3cd6-5037-9a09-0185be20bcc8?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F30c0b4e2%2F3db5%2F4705%2Fa587%2Fc7544da37e36%2F%24l%2Fimg_8632.jpg&sig=11f5583b5421015b64d75542740df983c860a9791860d6618e63c3685e70110b&width=1200&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=600&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=1200&auto=webp&height=800&fit=crop",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=1200&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/1aa7d9ad-b0e3-582b-bf61-4cb21250e266?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2Fac4d2888%2Fed4d%2F4693%2F87e8%2F5701a408b7de%2F%24l%2Fimg_4699.jpg&sig=bfd378242576431fed01d8e880ea4eadb6cc00e1667aaf6788d17ff0ccac1868&width=1200&auto=webp",
         "data:image/svg+xml;utf8,%3Csvg%20width%3D%22600%22%20height%3D%22400%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cpath%20fill%3D%22%23FBFBFB%22%20d%3D%22M0%200h600v400H0z%22%2F%3E%3Cpath%20fill%3D%22%23888%22%20fill-rule%3D%22nonzero%22%20d%3D%22M283.2%20277v-54.353h33.6V277h42v-72.47H384L300%20123l-84%2081.53h25.2V277z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/20402c25-5509-5046-a395-b72a93574d34?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F2e85fbbf%2Ff11a%2F485d%2F9127%2Fcd329a929d94%2F%24l%2Fimg_8635.jpg&sig=9cfdd5e65b45aa75b6dbae170caf2d2d8494221b63f0c0116d34e49d12e72d4e&width=1200&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/07e6a8b0-d9ae-5502-bdf4-c57d46e991f8?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F568f6342%2F288a%2F483d%2Fb5ee%2Fa845502f3b84%2F%24l%2Fimg_8630.jpg&sig=adb63cf36c91b434e8439770b959a65fb6ac0cc47993d0b3c54b29111c6617c3&width=1200&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/b50f88d0-0390-5860-9e87-0596152f3de7?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F0723482b%2Fd0aa%2F48a5%2Fb249%2F46b48f3e13ff%2F%24l%2Fimg_8637.jpg&sig=11983fe8851f602aad4054182405eccf4addc17da6bbc876290376168de5412d&width=1200&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/6e1a1f94-e7ed-54da-9051-50b425ea1cb0?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4f29eab8%2Fe4a6%2F4454%2F9f4a%2Fd440c799ab22%2F%24l%2Fimg_8636.jpg&sig=b235d8ce5ef92185e660c1785533cca58206a26abbe50447971c2b4787e850b1&width=1200&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/7f9d5045-622a-5a00-a99b-e9462845d7a3?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F7a1bbc34%2F2e13%2F4b06%2Fb5e6%2F8bde8e55566c%2F%24l%2Fimg_4700.jpg&sig=ea90e743c7ec6f05426f063f63ac9fd864059bba9c40f170c77f56329bbc6182&width=1200&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/407d59e4-adcc-5df5-a05f-6c434087c6a0?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2Fcd439be6%2Ff40e%2F4ff4%2Fb261%2Faf05967861a0%2F%24l%2Fimg_4701.jpg&sig=38100759db004bd2c8eaade3eb16b2586b40182a32510745a1296cb8cefb6f15&width=1200&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/0ae57038-b2fa-5bf8-bddb-c240bdd2b862?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F3dc932cc%2F4bcc%2F4ca0%2Fb44c%2Ff5d596559536%2F%24l%2Fimg_4702.jpg&sig=12848927d93b7886991d902742e7318dc44289a47330af54d7b3ec912b02ef15&width=1200&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/7aa73fb0-7c47-55a8-b081-8d5d25784da6?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2Fceaabb9e%2F4782%2F448a%2F896e%2Fbda4fea4025e%2F%24l%2Fimg_4703.jpg&sig=bb8524cf1249a46c6495f2fd22068f0cec063177032195a5c85a494c2cf79514&width=1200&auto=webp",
         "https://www.pararius.nl/frontend/assets/Pararius/Website/Component/ListingInsightsPanel/Presentation/Images/Calendar-N27ESNBE.svg",
         "https://www.pararius.nl/frontend/assets/Pararius/Website/Component/ListingInsightsPanel/Presentation/Images/Chat-TD2X26NP.svg",
         "https://www.pararius.nl/frontend/assets/Pararius/Website/Component/ListingInsightsPanel/Presentation/Images/Eye-AXDTE2SZ.svg",
         "https://www.pararius.nl/frontend/assets/Pararius/Website/Component/ListingInsightsPanel/Presentation/Images/Heart-SA7LTN5X.svg",
         "https://casco-media-prod.global.ssl.fastly.net/originals/7dab372a-3901-5dc4-af49-88f0d2ff5887/Vici-Vastgoed-Logo-Groot.png?width=1040",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=100&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=200&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=300&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=400&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=500&auto=webp",
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/741be007-9613-57d1-8a6e-f1d7c24217f0/364a528e-4a1f-5141-947b-90463e31cf65?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F984ad277%2F9d40%2F407d%2F81ab%2Fdc6b26180559%2F%24l%2Fimg_8644.jpg&sig=d06ceba669aeff86f8ef33f1ff6d38ed5ce9334d352adfbc7da1fad98b4e5bcd&width=700&auto=webp"
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=100&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=200&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=300&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=400&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=500&auto=webp",
+        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/bc91ee2d-2ab6-5f1e-a757-4a4f55772b55/142c03cd-f623-591e-bb54-527795cb5e02?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F4b99fa49%2Fd161%2F485a%2Fbdd8%2F6d5ffaf88348%2F%24l%2Fimg_4698.jpg&sig=5ce3117df917fe58dc9e614486818d1d17a6d0b897a997630e0088253b554e31&width=700&auto=webp"
       ],
-      "description": "Appartement – Herestraat 71, Grijpskerk Per begin december 2026 komt aan de Herestraat 71 in Grijpskerk een appartement van circa 60 m² beschikbaar. Het appartement is in 2024 opgeleverd, bevindt zich op de begane grond en beschikt over energielabel A+++. Het appartement beschikt over een ruime woonkamer met open keuken. De keuken is voorzien van: - Inbouwkoelkast - Inbouwvrieskast - Inductiekookplaat - Inbouwafzuigkap - Inbouw combi-oven/magnetron - Inbouwvaatwasser - Veel kastruimte Het appartement beschikt verder over één slaapkamer, van waaruit de eigen tuin bereikbaar is. Verder beschikt het appartement over een badkamer en een separate toiletruimte. Daarnaast kunnen bewoners gebruikmaken van een gemeenschappelijke fietsenberging. Locatie Het appartement is gelegen aan de Herestraat in Grijpskerk. Diverse dagelijkse voorzieningen, waaronder winkels en een supermarkt, bevinden zich in de directe omgeving. Grijpskerk beschikt tevens over een treinstation met verbindingen richting Groningen en Leeuwarden. Huurinformatie - Kale huur: € 1.220,- per maand - Gas, water, elektra en internet: huurder is zelf verantwoordelijk voor het afsluiten van de leveringscontracten - Waarborgsom: € 2.440,- (twee maanden kale huur) - Minimale huurtermijn: 12 maanden Beschikbaar per begin december 2026 Bijzonderheden - Woonoppervlakte van circa 60 m² - Opgeleverd in 2024 - Energielabel A+++ - Gelegen op de begane grond - Ruime woonkamer met open keuken - Keuken voorzien van diverse inbouwapparatuur - Eén slaapkamer - Eigen tuin - Gemeenschappelijke fietsenberging Kandidaten / geïnteresseerden Wij ontvangen veel belangstelling voor onze woonruimtes. Heeft u een informatieverzoek ingediend of een bezichtiging aangevraagd en ontvangt u geen reactie van ons? Dan kunt u ervan uitgaan dat de verhuurder inmiddels heeft gekozen voor andere kandidaten.",
+      "description": "Te huur: ruime studentenkamer met eigen keuken en badkamer – Gerststraat 2, Enschede Aan de Gerststraat 2 in Enschede komt per 1 januari 2027 deze ruime en nette onzelfstandige woonruimte (kamer 2) beschikbaar. De kamer onderscheidt zich van een reguliere studentenkamer doordat je beschikt over een eigen complete keuken én eigen badkamer. De kamer De kamer heeft een totale oppervlakte van circa 34 m² en beschikt over een ruime woon-/slaapkamer, een eigen keuken en een eigen badkamer. De kamer is onderdeel van een pand met in totaal 7 onzelfstandige woonruimtes, verdeeld over drie verdiepingen. De eigen keuken is onder andere voorzien van: - Inductiekookplaat - Inbouw afzuigkap - Inbouw vaatwasser - Inbouw koelkast - Voldoende kastruimte Daarnaast beschikt de kamer over een eigen nette badkamer met onder andere een wastafelmeubel en inloopdouche. Alleen de toiletten worden gedeeld met de overige bewoners. In het pand zijn hiervoor in totaal 4 toiletten aanwezig voor 7 kamers. Ligging De Gerststraat is gunstig gelegen in Enschede. Het centrum, station, winkels, supermarkten, horeca en andere dagelijkse voorzieningen zijn eenvoudig per fiets bereikbaar. Ook de Universiteit Twente is goed per fiets en openbaar vervoer te bereiken. De woonruimte is daarmee met name interessant voor studenten en beginnend werkenden die op zoek zijn naar hun eerste eigen plek in Enschede, maar daarbij graag meer privacy, ruimte en eigen voorzieningen willen dan bij een traditionele studentenkamer. Huurprijs en voorwaarden De maandelijkse kosten bedragen: - Kale huur: € 775,- - Voorschot servicekosten: € 100,- Totale maandelijkse huurprijs: € 875,- Onder de leveringen valt een voorschot voor onder andere gas, water, elektriciteit en internet. De waarborgsom bedraagt tweemaal de kale maandhuur, oftewel € 1.550,-. De minimale huurperiode bedraagt 12 maanden. Kenmerken - Adres: Gerststraat 2, kamer 2, Enschede - Beschikbaar per: 1 januari 2027 - Oppervlakte: circa 34 m² - Eigen complete keuken - Eigen badkamer - Gedeelde toiletten - Kale huur: € 775,- - Voorschot servicekosten: € 100,- - Waarborgsom: € 1.550,- - Minimale huurperiode: 12 maanden Let op: het betreft nadrukkelijk een onzelfstandige woonruimte/kamer. De keuken en badkamer behoren volledig tot de eigen woonruimte. De toiletten zijn gezamenlijke voorzieningen en worden gedeeld met de overige bewoners van het pand. Interesse? Ben jij op zoek naar een ruime kamer met veel eigen voorzieningen in Enschede? Stuur ons dan een bericht met een korte introductie over jezelf, bijvoorbeeld je leeftijd, wat je doet qua studie of werk en vanaf wanneer je woonruimte zoekt. Op basis daarvan nemen wij contact op voor het eventueel inplannen van een bezichtiging.",
+      "city": "Enschede",
+      "rooms": "",
+      "area": "33"
+    },
+    {
+      "external_id": "pararius_49adf0b7e8e4e468",
+      "title": "Just a moment...",
+      "url": "https://www.pararius.nl/kamer-te-huur/groningen/5de162ac/jupiterstraat",
+      "price": "",
+      "image": "",
+      "images": [],
+      "description": "",
+      "city": "Groningen",
+      "rooms": "",
+      "area": ""
+    },
+    {
+      "external_id": "pararius_4384adad77ee9db7",
+      "title": "Just a moment...",
+      "url": "https://www.pararius.nl/appartement-te-huur/grijpskerk/741be007/herestraat",
+      "price": "",
+      "image": "",
+      "images": [],
+      "description": "",
       "city": "Grijpskerk",
-      "rooms": "",
-      "area": "60"
-    },
-    {
-      "external_id": "pararius_1b51b65a67480ac6",
-      "title": "Just a moment...",
-      "url": "https://www.pararius.nl/kamer-te-huur/groningen/a54a38cb/jupiterstraat",
-      "price": "635",
-      "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/a54a38cb-5ec2-5145-ba9e-005fdc76ee83/6b0a76ac-d4c9-53d6-9a58-c6e769622648?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F72c75e71%2F7ff8%2F4e75%2Fa310%2F685e97c52710%2F%24l%2Fimg_7825.jpg&sig=fef41005fb608c09ac23b5bb980909bfd8a2e16cba292703183c48693a47b10e&width=600&auto=webp",
-      "images": [
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/a54a38cb-5ec2-5145-ba9e-005fdc76ee83/6b0a76ac-d4c9-53d6-9a58-c6e769622648?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F72c75e71%2F7ff8%2F4e75%2Fa310%2F685e97c52710%2F%24l%2Fimg_7825.jpg&sig=fef41005fb608c09ac23b5bb980909bfd8a2e16cba292703183c48693a47b10e&width=600&auto=webp"
-      ],
-      "description": "",
-      "city": "Groningen",
-      "rooms": "",
-      "area": ""
-    },
-    {
-      "external_id": "pararius_6d0a72ae76df9b0d",
-      "title": "Just a moment...",
-      "url": "https://www.pararius.nl/kamer-te-huur/groningen/4c8109f0/jupiterstraat",
-      "price": "665",
-      "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/2e89f299-d10d-52c4-b229-274d8ce06e4c/ce120b8d-7694-530a-b1f2-40370be02522?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F22953%2Ffiles%2Fphotos%2Foriginals%2F7e3a9fa3d22b229a7ebbea788a2200a3aae6e3cc6fdf4ebbf772b2499d6634ce.jpg&sig=7e27d6779b33e45c2c85fa5321855bef77a6f34efd1e4d38a583a982955123c5&width=600&auto=webp",
-      "images": [
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/2e89f299-d10d-52c4-b229-274d8ce06e4c/ce120b8d-7694-530a-b1f2-40370be02522?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F22953%2Ffiles%2Fphotos%2Foriginals%2F7e3a9fa3d22b229a7ebbea788a2200a3aae6e3cc6fdf4ebbf772b2499d6634ce.jpg&sig=7e27d6779b33e45c2c85fa5321855bef77a6f34efd1e4d38a583a982955123c5&width=600&auto=webp"
-      ],
-      "description": "",
-      "city": "Groningen",
-      "rooms": "",
-      "area": ""
-    },
-    {
-      "external_id": "pararius_ace76236396008b8",
-      "title": "Just a moment...",
-      "url": "https://www.pararius.nl/kamer-te-huur/groningen/9f65b2be/jupiterstraat",
-      "price": "630",
-      "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/d8095cd5-16d5-5f51-8dba-056e8fc2a92a/d0c59370-4ab8-5479-b60a-aede63d33705?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F96cdb8bb%2F39a1%2F4bd1%2F92d1%2Fd778812d40c7%2F%24l%2Fschermafbeelding%25202024-12-24%2520om%252016.46.19.png&sig=71b252d99d9c76b7507002e540a903f3184211677bd61e3767423f93e0830312&width=600&auto=webp",
-      "images": [
-        "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/d8095cd5-16d5-5f51-8dba-056e8fc2a92a/d0c59370-4ab8-5479-b60a-aede63d33705?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F96cdb8bb%2F39a1%2F4bd1%2F92d1%2Fd778812d40c7%2F%24l%2Fschermafbeelding%25202024-12-24%2520om%252016.46.19.png&sig=71b252d99d9c76b7507002e540a903f3184211677bd61e3767423f93e0830312&width=600&auto=webp"
-      ],
-      "description": "",
-      "city": "Groningen",
       "rooms": "",
       "area": ""
     }
